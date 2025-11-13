@@ -1,0 +1,2 @@
+Model,Accuracy,F1-Score,Training Time (s),Parameters (trainable)
+Vision Transformer,0.3143309580364212,0.24401423888013551,561.623809337616,906091

@@ -1,0 +1,10 @@
+# Data and models
+data/
+models/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
